@@ -135,5 +135,5 @@ app.include_router(doctors_router, prefix="/api/v1")
 app.include_router(appointments_router, prefix="/api/v1")
 
 
-# For Vercel deployment
-# The app instance must be named 'app' for Vercel to detect it
+# For Vercel deployment - ASGI handler
+handler = app
