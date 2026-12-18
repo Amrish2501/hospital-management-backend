@@ -133,7 +133,3 @@ app.include_router(hospitals_router, prefix="/api/v1")
 app.include_router(departments_router, prefix="/api/v1")
 app.include_router(doctors_router, prefix="/api/v1")
 app.include_router(appointments_router, prefix="/api/v1")
-
-
-# For Vercel deployment - ASGI handler
-handler = app
